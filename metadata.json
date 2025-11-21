@@ -1,0 +1,8 @@
+{
+  "name": "Genz News App",
+  "description": "A modern news application designed for the next generation, integrating multimedia, AI-generated content, user updates, and live streams. Features categories like sports, politics, agriculture, and innovations with interactive AI tools.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
